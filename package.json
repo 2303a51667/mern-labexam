@@ -1,0 +1,18 @@
+{
+  "name": "mern-integration-tests",
+  "version": "1.0.0",
+  "scripts": {
+    "backend:install": "cd backend && npm install",
+    "frontend:install": "cd frontend && npm install",
+    "install:all": "npm run backend:install && npm run frontend:install",
+    "backend:dev": "cd backend && npm run dev",
+    "frontend:dev": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run backend:dev\" \"npm run frontend:dev\"",
+    "backend:test": "cd backend && npm test",
+    "test:all": "npm run backend:test"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+
